@@ -4,13 +4,16 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    border: 1px solid black;
 }
 
 body{
     width: 100vw;
     height: 100vh;
     overflow: hidden;
+}
+
+.u-border{
+    border: 1px solid black;
 }
 
 .content_wrapper{
@@ -23,12 +26,14 @@ body{
     width: 3rem;
     aspect-ratio: 1/1;
     border-radius: 50%;
+    border: 1px solid black;
 }
 
 header{
     display: flex;
     justify-content: flex-end;
     padding: .4rem;
+    border-bottom: 1px solid black;
 
     button{
         background-color: lightgreen;
@@ -42,6 +47,7 @@ main{
 
     .main-left{
         flex: 1;
+        border-right: 1px solid black;
         
         .wrapper{
             padding: 1rem;
@@ -70,6 +76,7 @@ main{
         .main-right-container{
             flex: 1;
             padding: 1rem;
+            border-right: 1px solid black;
             
             .wrapper{
                 flex: 1;
@@ -77,18 +84,24 @@ main{
                 display: flex;
                 justify-content: center;
                 align-items: center;
+                background-color: #fcfeff;
 
                 .card{
                     width: 40%;
                     height: 30%;
                     display: flex;
                     flex-direction: column;
+                    background-color: white;
 
                     .cover{
                         flex: 3;
+                        display: flex;
+                        justify-content: flex-end;
+                        align-items: flex-start;
+                        border-bottom: 1px solid black;
+                        background-color: #f9faff;
                         
                         span{
-                            float: right;
                             margin: .4rem;
                         }
                     }
@@ -96,7 +109,7 @@ main{
                     .content{
                         flex: 1;
                         display: flex;
-                        padding: .4rem;
+                        padding: 1rem;
 
                         .content-left{
                             flex: 1;
@@ -108,10 +121,9 @@ main{
                         }
                         
                         .action-button{
-                            border: none;
                             height: 100%;
                             aspect-ratio: 1/1;
-                            border-radius: 2px;
+                            border-radius: 6px;
                             background-color: lightgreen;
                         }
                     }
@@ -133,10 +145,12 @@ footer{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: .4rem;
+    padding: .4rem 1rem;
+    border-top: 1px solid black;
 
     .profile_wrapper{
         display: flex;
         align-items: center;
+        gap: 1rem;
     }
 }
